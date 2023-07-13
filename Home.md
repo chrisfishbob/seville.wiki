@@ -1,1 +1,1 @@
-Welcome to the seville wiki!
+Welcome to the Seville wiki!
